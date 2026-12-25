@@ -16,7 +16,7 @@ generation on iOS.
 - Swift Package Manager and CocoaPods support
 - Bundled Apple privacy manifest
 
-The minimum deployment target is iOS 12.
+The minimum deployment target is iOS 15.
 
 ## Installation
 
@@ -35,7 +35,7 @@ Select the `Deeplinkly` product and add it to your app target. For a
 dependencies: [
     .package(
         url: "https://github.com/Deeplinkly/ios_deeplinkly.git",
-        from: "1.2.1"
+        from: "1.3.0"
     )
 ]
 ```

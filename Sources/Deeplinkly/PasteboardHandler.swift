@@ -44,9 +44,8 @@ enum PasteboardHandler {
     private static let sourcePasteControl = "paste_control"
 
     /// Raw UTI strings rather than `UTType`, which would drag in
-    /// UniformTypeIdentifiers (iOS 14+) and an availability guard onto a file
-    /// that has to build against our iOS 12 deployment target. These
-    /// identifiers are stable and predate both.
+    /// UniformTypeIdentifiers for two constants. These identifiers are stable
+    /// and predate it.
     ///
     /// `public.url` is what a `text/uri-list` clipboard write maps to, so it is
     /// both what the paste control accepts and what [readURLString] falls back
@@ -204,8 +203,8 @@ enum PasteboardHandler {
         }
 
         if #available(iOS 16.0, *) {
-            UIPasteboard.general.detectPatterns(for: [.probableWebURL]) { result in
-                answer((try? result.get())?.contains(.probableWebURL) ?? false)
+            UIPasteboard.general.detectPatterns(for: [\.probableWebURL]) { result in
+                answer((try? result.get())?.contains(\.probableWebURL) ?? false)
             }
             return
         }

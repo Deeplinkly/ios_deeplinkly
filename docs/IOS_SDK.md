@@ -1,7 +1,7 @@
 # iOS SDK integration guide
 
 This guide covers native UIKit and SwiftUI integration with Deeplinkly. The SDK
-supports iOS 12 and later through Swift Package Manager and CocoaPods.
+supports iOS 15 and later through Swift Package Manager and CocoaPods.
 
 ## Install
 
@@ -16,7 +16,7 @@ For a package manifest:
 dependencies: [
     .package(
         url: "https://github.com/Deeplinkly/ios_deeplinkly.git",
-        from: "1.2.1"
+        from: "1.3.0"
     )
 ]
 ```

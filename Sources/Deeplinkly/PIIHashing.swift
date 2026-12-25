@@ -91,10 +91,8 @@ enum PIIHashing {
 
     /// SHA-256 of the normalised value, lowercase hex, or nil.
     ///
-    /// CommonCrypto rather than CryptoKit: `SHA256` is iOS 13+, and this SDK
-    /// deploys to iOS 12. Raising the floor to get a nicer API would drop
-    /// devices for every consumer, which is a much larger decision than this
-    /// function deserves.
+    /// CommonCrypto rather than CryptoKit, from when this SDK deployed to iOS 12
+    /// and `SHA256` was unavailable. The digests are identical.
     static func digest(_ field: String, _ value: String) -> String? {
         guard let normalized = normalize(field, value),
             let data = normalized.data(using: .utf8)

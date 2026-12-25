@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.0 - 2026-12-26
+
+- The minimum deployment target is now iOS 15, up from iOS 12. Xcode 27 rejects
+  targets below 15.0, so the pod's privacy bundle failed the build of any
+  CocoaPods app using it. An app that still targets iOS 12, 13 or 14 should stay
+  on 1.2.1.
+- Replaces a pasteboard detection call deprecated in iOS 15 with its successor.
+  Behaviour is unchanged.
+
 ## 1.2.1 - 2026-08-30
 
 - `SdkInfo.version` reported `1.0.1` while the package was 1.2.0, so 1.2.0

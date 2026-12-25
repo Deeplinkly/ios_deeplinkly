@@ -1,7 +1,7 @@
 Pod::Spec.new do |s|
   s.name             = 'Deeplinkly'
   s.module_name      = 'Deeplinkly'
-  s.version          = '1.2.1'
+  s.version          = '1.3.0'
   s.summary          = 'Deep linking, deferred deep linking, and attribution for iOS.'
   s.description      = <<-DESC
 Deeplinkly resolves deep links, restores deferred destinations, records
@@ -15,7 +15,7 @@ first-touch attribution, and reports privacy-tiered device context on iOS.
     :tag => s.version.to_s
   }
 
-  s.ios.deployment_target = '12.0'
+  s.ios.deployment_target = '15.0'
   s.swift_version = '5.0'
   s.source_files = 'Sources/Deeplinkly/**/*.swift'
 
